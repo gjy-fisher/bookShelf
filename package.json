@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/gjy-fisher/bookShelf#readme",
   "devDependencies": {
-    "pre-commit": "^1.2.2"
+    "pre-commit": "^2.0.0"
   },
   "dependencies": {
     "fs-extra": "^8.1.0"
